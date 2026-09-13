@@ -1,25 +1,21 @@
-# Compiled Python modules
-*.pyc
-*.so
-*.pyd
-
-# Bad large data
-makeit/data/chemical_names_*
-makeit/data/context/fp256noFtr_NN10_BT.pickle
-makeit/data/context/flow_condition_data4
-test/*
-makeit/predict/output/*
-output/*
-askcos_site/static/admin/*
-*celery_logs*
 
 # artfacts from using JupyterLab
-*ipynb_checkpoints*
-
-# ignore SSL key
+askcos_site/static/admin/*
+# Bad large data
+*celery_logs*
+# Compiled Python modules
 deploy/askcos.ssl.cert
 deploy/askcos.ssl.key
-
-# ignore pycharm folder
 .idea/
-
+# ignore pycharm folder
+# ignore SSL key
+*ipynb_checkpoints*
+makeit/data/chemical_names_*
+makeit/data/context/flow_condition_data4
+makeit/data/context/fp256noFtr_NN10_BT.pickle
+makeit/predict/output/*
+output/*
+*.pyc
+*.pyd
+*.so
+test/*

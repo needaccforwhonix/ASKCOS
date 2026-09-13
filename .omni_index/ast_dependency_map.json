@@ -1,0 +1,6094 @@
+[
+  {
+    "file": "Dockerfile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitattributes",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".dockerignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "README.md",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": ".gitignore",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/modules.rst",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/conf.py",
+    "dependencies": [
+      "sys",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/Makefile",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/index.rst",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "docs/make.bat",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/global_config.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/site_selectivity.py",
+    "dependencies": [
+      "sys",
+      "tf_predictor",
+      "os",
+      "makeit.synthetic.selectivity.multitask_model",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/multitask_model.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.models",
+      "makeit",
+      "functools",
+      "tensorflow.compat.v1",
+      "os",
+      "makeit.synthetic.selectivity.mol_graph",
+      "makeit.synthetic.selectivity.ioutils_direct",
+      "linearND",
+      "partial",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.nn",
+      "global_config",
+      "atom_fdim",
+      "rcnn_wl_last",
+      "binary_features_batch",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/site_selectivity_test.py",
+    "dependencies": [
+      "Site_Predictor",
+      "unittest",
+      "makeit.synthetic.selectivity.site_selectivity",
+      "tensorflow.compat.v1"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/electronegs.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/mol_graph.py",
+    "dependencies": [
+      "Chem",
+      "rdkit",
+      "numpy",
+      ".electronegs",
+      "electronegs"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/selectivity/ioutils_direct.py",
+    "dependencies": [
+      "bond_fdim",
+      "makeit.synthetic.selectivity.mol_graph",
+      "numpy",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/impurity/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/impurity/impurity_predictor.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.fast_filter",
+      "Chem",
+      "TemplateFreeNeuralNetScorer",
+      "combinations",
+      "os",
+      "FastFilterScorer",
+      "WLN_AtomMapper",
+      "rdkit",
+      "rdkit.Chem",
+      "makeit.synthetic.atom_mapper.wln_mapper",
+      "itertools",
+      "socket",
+      "time",
+      "Draw",
+      "makeit.synthetic.evaluation.template_free",
+      "tqdm"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/transformer.py",
+    "dependencies": [
+      "ForwardResult",
+      "MyLogger",
+      "DefaultPrioritizer",
+      "makeit.utilities.reactants",
+      "partial",
+      "PopularityTemplatePrioritizer",
+      "makeit.utilities.io.pickle",
+      "makeit.utilities.outcomes",
+      "pymongo",
+      "makeit.prioritization.default",
+      "functools",
+      "summarize_reaction_outcome",
+      "makeit.prioritization.templates.popularity",
+      "makeit.interfaces.forward_enumerator",
+      "makeit.global_config",
+      "os",
+      "__future__",
+      "makeit.interfaces.template_transformer",
+      "RelevanceTemplatePrioritizer",
+      "makeit.synthetic.enumeration.results",
+      "clean_reactant_mapping",
+      "MongoClient",
+      "makeit.prioritization.templates.relevance",
+      "numpy",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "ForwardEnumerator",
+      "print_function",
+      "TemplateTransformer",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/transformer_test.py",
+    "dependencies": [
+      "makeit.global_config",
+      "ForwardResult",
+      "sys",
+      "os",
+      "cPickle",
+      "makeit.synthetic.enumeration.results",
+      "makeit.synthetic.enumeration.transformer",
+      "unittest",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/results.py",
+    "dependencies": [
+      "AllChem",
+      "numpy",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/200.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/900.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/700.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/800.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/300.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/100.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/500.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/400.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/enumeration/test_data/600.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/context/neuralnetwork_test.py",
+    "dependencies": [
+      "makeit.global_config",
+      "numpy",
+      "os",
+      "makeit.synthetic.context.neuralnetwork",
+      "unittest",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/context/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/context/nearestneighbor.py",
+    "dependencies": [
+      "random",
+      "MyLogger",
+      "joblib",
+      "deque",
+      "NearestNeighbors",
+      "makeit.utilities.io.pickle",
+      "sklearn.neighbors",
+      "pymongo",
+      "makeit.global_config",
+      "makeit.interfaces.context_recommender",
+      "makeit.utilities.fingerprinting",
+      "global_config",
+      "MongoClient",
+      "numpy",
+      "makeit.utilities.strings",
+      "sklearn.externals",
+      "AllChem",
+      "ContextRecommender",
+      "makeit.utilities.io.logger",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/context/neuralnetwork.py",
+    "dependencies": [
+      "makeit.global_config",
+      "tensorflow.keras",
+      "Chem",
+      "tensorflow.keras.models",
+      "numpy",
+      "tensorflow.compat.v1",
+      "makeit.utilities.fingerprinting",
+      "MyLogger",
+      "stats",
+      "ContextRecommender",
+      "makeit.interfaces.context_recommender",
+      "scipy",
+      "makeit.utilities.io.logger",
+      "rdkit",
+      "backend",
+      "model_from_json",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/context/test_data/get_n_conditions.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/template_free.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "pymongo",
+      "Descriptors",
+      "itemgetter",
+      "makeit.utilities.contexts",
+      "makeit.synthetic.evaluation.rexgen_direct.predict",
+      "makeit.global_config",
+      "os",
+      "Scorer",
+      "MongoClient",
+      "TFFP",
+      "numpy",
+      "makeit.utilities.io.logger",
+      "operator",
+      "json",
+      "makeit.interfaces.scorer",
+      "time",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/tree_evaluator.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "DefaultPrioritizer",
+      "allow_join_result",
+      "Evaluator",
+      "RankContextPrioritizer",
+      "makeit.prioritization.contexts.probability",
+      "queue",
+      "makeit.prioritization.default",
+      "Queue",
+      "celery.result",
+      "makeit.utilities.contexts",
+      "multiprocessing",
+      "model_loader",
+      "makeit.prioritization.contexts.rank",
+      "makeit.global_config",
+      "ProbabilityContextPrioritizer",
+      "makeit.utilities.io",
+      "evaluate",
+      "with_dummy",
+      "askcos_site.askcos_celery.contextrecommender.cr_coordinator",
+      "askcos_site.askcos_celery.treeevaluator.scoring_coordinator",
+      "makeit.utilities.io.logger",
+      "makeit.synthetic.evaluation.evaluator",
+      "makeit.utilities.with_dummy",
+      "Process",
+      "time",
+      "get_context_recommendations"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/fast_filter.py",
+    "dependencies": [
+      "tensorflow.keras.models",
+      "rdkit",
+      "MyLogger",
+      "backend",
+      "create_rxn_Morgan2FP_separately",
+      "pymongo",
+      "tensorflow.keras",
+      "csv",
+      "makeit.global_config",
+      "Chem",
+      "os",
+      "makeit.utilities.fingerprinting",
+      "load_model",
+      "Scorer",
+      "tqdm",
+      "MongoClient",
+      "numpy",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "makeit.interfaces.scorer",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/evaluator.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "allow_join_result",
+      "load_fastfilter",
+      "makeit.utilities.descriptors",
+      "makeit.utilities.outcomes",
+      "makeit.utilities.parsing",
+      "Inf",
+      "summarize_reaction_outcome",
+      "celery.result",
+      "parse_molecule_to_smiles",
+      "multiprocessing",
+      "makeit.global_config",
+      "edits_to_tensor",
+      "makeit.utilities.io.model_loader",
+      "numpy",
+      "makeit.utilities.io.logger",
+      "Process",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/evaluation_test.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.fast_filter",
+      "makeit.global_config",
+      "os",
+      "makeit.synthetic.evaluation.evaluator",
+      "unittest",
+      "pickle",
+      "makeit.synthetic.evaluation.template_free"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/template_based_aux.py",
+    "dependencies": [
+      "keras.regularizers",
+      "MyLogger",
+      "matplotlib",
+      "makeit.utilities.threadsafe",
+      "Flatten",
+      "makeit.utilities.descriptors",
+      "makeit.utilities.io.pickle",
+      "backend",
+      "itertools",
+      "ModelCheckpoint",
+      "keras.layers",
+      "keras.models",
+      "keras.layers.core",
+      "plot",
+      "SGD",
+      "edits_to_vectors",
+      "keras.layers.convolutional",
+      "scipy.stats",
+      "TimeDistributed",
+      "Model",
+      "threadsafe_generator",
+      "coo_matrix",
+      "keras.layers.wrappers",
+      "to_categorical",
+      "keras",
+      "l2",
+      "keras.callbacks",
+      "os",
+      "h5py",
+      "Dense",
+      "Convolution1D",
+      "matplotlib.pyplot",
+      "keras.optimizers",
+      "argparse",
+      "keras.utils.visualize_util",
+      "numpy",
+      "scipy.sparse",
+      "keras.utils.np_utils",
+      "makeit.utilities.io.logger",
+      "json",
+      "time",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/template_based.py",
+    "dependencies": [
+      "sys",
+      "ForwardResult",
+      "makeit.synthetic.evaluation.template_based_aux",
+      "MyLogger",
+      "allow_join_result",
+      "makeit.utilities.reactants",
+      "makeit.utilities.descriptors",
+      "makeit.utilities.io.pickle",
+      "makeit.utilities.outcomes",
+      "queue",
+      "makeit.utilities.parsing",
+      "pymongo",
+      "build",
+      "Queue",
+      "edits_to_vectors",
+      "summarize_reaction_outcome",
+      "itemgetter",
+      "celery.result",
+      "makeit.utilities.contexts",
+      "multiprocessing",
+      "askcos_site.askcos_celery.treeevaluator.forward_trans_worker",
+      "makeit.synthetic.enumeration.transformer",
+      "makeit.global_config",
+      "os",
+      "Scorer",
+      "get_outcomes",
+      "makeit.synthetic.enumeration.results",
+      "ForwardTransformer",
+      "parse_list_to_smiles",
+      "clean_reactant_mapping",
+      "with_dummy",
+      "MongoClient",
+      "numpy",
+      "makeit.utilities.io.logger",
+      "operator",
+      "makeit.utilities.with_dummy",
+      "json",
+      "makeit.interfaces.scorer",
+      "time",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/predict_test.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_release.predict",
+      "unittest",
+      "pickle",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/predict.py",
+    "dependencies": [
+      "sys",
+      "makeit.synthetic.evaluation.rexgen_release.CoreFinder",
+      "os",
+      "CandRanker",
+      "CoreFinder",
+      "rdkit.Chem",
+      "makeit.synthetic.evaluation.rexgen_release.CandRanker"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/uspto_samples.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/__init__.py",
+    "dependencies": [
+      "CoreFinder",
+      ".core_finder"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/mol_graph_test.py",
+    "dependencies": [
+      "sys",
+      "numpy",
+      "os",
+      "makeit.synthetic.evaluation.rexgen_release.CoreFinder.mol_graph",
+      "unittest",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/ioutils.py",
+    "dependencies": [
+      "bond_fdim",
+      ".mol_graph",
+      "numpy",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/core_finder.py",
+    "dependencies": [
+      "sys",
+      "tensorflow.compat.v1",
+      ".ioutils",
+      "linearND",
+      ".mol_graph",
+      ".models",
+      "atom_fdim",
+      "..utils.nn"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/models.py",
+    "dependencies": [
+      ".mol_graph",
+      "max_nb",
+      "tensorflow.compat.v1",
+      "..utils.nn"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/mol_graph.py",
+    "dependencies": [
+      "numpy",
+      "sys",
+      "rdkit",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/reaxys-400-3/checkpoint",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/reaxys-400-3/LOG",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/test_data/CF_smiles2graph_batch.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/uspto-300-3/checkpoint",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/uspto-300-3/test.cbond",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/uspto-300-3/train.cbond",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CoreFinder/uspto-300-3/LOG",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/test_data/predict.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/__init__.py",
+    "dependencies": [
+      "CandRanker",
+      ".cand_ranker"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/mol_graph_test.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_release.CandRanker.mol_graph",
+      "unittest",
+      "pickle",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/edit_mol.py",
+    "dependencies": [
+      "Chem",
+      "rdkit",
+      "optparse",
+      "RDLogger",
+      "OptionParser"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/models.py",
+    "dependencies": [
+      ".mol_graph",
+      "max_nb",
+      "tensorflow.compat.v1",
+      "..utils.nn"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/mol_graph.py",
+    "dependencies": [
+      "numpy",
+      "random",
+      "rdkit",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/cand_ranker.py",
+    "dependencies": [
+      ".edit_mol",
+      "tensorflow.compat.v1",
+      "rdkit",
+      "linearND",
+      ".mol_graph",
+      ".models",
+      "atom_fdim",
+      "edit_mol",
+      "..utils.nn",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/uspto-320-3/checkpoint",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/uspto-320-3/test.cbond",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/uspto-320-3/LOG",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/uspto-320-3/oracle.cbond",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/CandRanker/test_data/CR_smiles2graph.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/utils/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_release/utils/nn.py",
+    "dependencies": [
+      "tensorflow.compat.v1",
+      "numpy",
+      "scipy.sparse",
+      "csc_matrix",
+      "math"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/predict_test.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_direct.predict",
+      "unittest",
+      "pickle",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/predict.py",
+    "dependencies": [
+      "sys",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.directcorefinder",
+      "DirectCoreFinder",
+      "os",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.directcandranker",
+      "DirectCandRanker",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/eval_by_smiles.py",
+    "dependencies": [
+      "Chem",
+      "rdkit",
+      "optparse",
+      "AllChem",
+      "RDLogger",
+      "OptionParser",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/test_data/predict.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/models.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.nn",
+      "max_nb",
+      "tensorflow.compat.v1",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.mol_graph_direct_useScores"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/nn.py",
+    "dependencies": [
+      "tensorflow.compat.v1",
+      "numpy",
+      "scipy.sparse",
+      "csc_matrix",
+      "math"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/edit_mol_direct_useScores.py",
+    "dependencies": [
+      "Chem",
+      "rdkit",
+      "optparse",
+      "RDLogger",
+      "OptionParser"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/mol_graph_direct_useScores.py",
+    "dependencies": [
+      "numpy",
+      "random",
+      "rdkit",
+      "combinations",
+      "cProfile",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.edit_mol_direct_useScores",
+      "get_product_smiles",
+      "itertools",
+      "defaultdict",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/rank_diff_wln/directcandranker.py",
+    "dependencies": [
+      "tensorflow.compat.v1",
+      "rdkit",
+      "linearND",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.nn",
+      "Queue",
+      "makeit",
+      "multiprocessing",
+      "Chem",
+      "os",
+      "optparse",
+      "threading",
+      "global_config",
+      "atom_fdim",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.mol_graph_direct_useScores",
+      "edit_mol",
+      "math",
+      "makeit.synthetic.evaluation.rexgen_direct.rank_diff_wln.models",
+      "numpy",
+      "OptionParser",
+      "makeit.synthetic.evaluation.rexgen_direct.eval_by_smiles"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/mol_graph_rich.py",
+    "dependencies": [
+      "sys",
+      "numpy",
+      "rdkit",
+      "rdkit.Chem.rdChemReactions",
+      "rdkit.Chem.EState",
+      "rdkit.Chem.rdMolDescriptors",
+      "rdkit.Chem.rdPartialCharges",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/directcorefinder.py",
+    "dependencies": [
+      "tensorflow.compat.v1",
+      "linearND",
+      "partial",
+      "Queue",
+      "makeit",
+      "functools",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.ioutils_direct",
+      "multiprocessing",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.mol_graph",
+      "Counter",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.models",
+      "os",
+      "optparse",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.nn",
+      "threading",
+      "global_config",
+      "atom_fdim",
+      "math",
+      "OptionParser",
+      "collections"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/mol_graph_test.py",
+    "dependencies": [
+      "sys",
+      "numpy",
+      "os",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.mol_graph_rich",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.mol_graph",
+      "unittest",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/models.py",
+    "dependencies": [
+      "max_nb",
+      "tensorflow.compat.v1",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.mol_graph",
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.nn"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/nn.py",
+    "dependencies": [
+      "tensorflow.compat.v1",
+      "numpy",
+      "scipy.sparse",
+      "csc_matrix",
+      "math"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/mol_graph.py",
+    "dependencies": [
+      "numpy",
+      "sys",
+      "rdkit",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/ioutils_direct.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_direct.core_wln_global.mol_graph",
+      "bond_fdim",
+      "numpy",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/test_data/mg_smiles2graph_list.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/evaluation/rexgen_direct/core_wln_global/test_data/mgr_smiles2graph_list.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/atom_mapper/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/synthetic/atom_mapper/wln_mapper.py",
+    "dependencies": [
+      "makeit.global_config",
+      "TFFP",
+      "numpy",
+      "MyLogger",
+      "makeit.utilities.io.logger",
+      "makeit.synthetic.evaluation.rexgen_direct.predict",
+      "rdmolops",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/interfaces/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/interfaces/template_transformer.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "gzip",
+      "rdchiralReaction",
+      "MyLogger",
+      "os",
+      "bson.objectid",
+      "AllChem",
+      "rdkit.Chem",
+      "rdchiral.initialization",
+      "makeit.utilities.io.logger",
+      "json",
+      "makeit.utilities.io.pickle",
+      "ObjectId",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/interfaces/scorer.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/interfaces/context_recommender.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/interfaces/forward_enumerator.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/conditions.py",
+    "dependencies": [
+      "numpy",
+      "__future__",
+      "AllChem",
+      "print_function",
+      "defaultdict",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/atoms.py",
+    "dependencies": [
+      "subprocess",
+      "os",
+      "rdkit.Chem.AllChem",
+      "rdkit.Chem.rdPartialCharges",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/fingerprinting.py",
+    "dependencies": [
+      "makeit.global_config",
+      "Chem",
+      "numpy",
+      "MyLogger",
+      "rdkit",
+      "AllChem",
+      "makeit.utilities.parsing",
+      "makeit.utilities.io.logger",
+      "check_smiles",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/contexts.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "numpy",
+      "MyLogger",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "MongoClient",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/descriptors.py",
+    "dependencies": [
+      "numpy",
+      "rdkit.Chem.rdChemReactions",
+      "MyLogger",
+      "rdkit.Chem",
+      "rdkit.Chem.EState",
+      "makeit.utilities.io.logger",
+      "atom_dftb",
+      "rdkit.Chem.rdMolDescriptors",
+      "rdkit.Chem.rdPartialCharges",
+      "makeit.utilities.atoms",
+      "rdkit.Chem.Descriptors"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/canonicalization.py",
+    "dependencies": [
+      "rdkit.Chem",
+      "rdkit.Chem.AllChem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/formats.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/with_dummy.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/parsing.py",
+    "dependencies": [
+      "makeit.global_config",
+      "MyLogger",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/cluster.py",
+    "dependencies": [
+      "numpy",
+      "__future__",
+      "AllChem",
+      "hdbscan",
+      "print_function",
+      "sklearn.cluster",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/strings.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/threadsafe.py",
+    "dependencies": [
+      "threading"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/reactants.py",
+    "dependencies": [
+      "makeit.global_config",
+      "MyLogger",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/outcomes.py",
+    "dependencies": [
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/historian/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/historian/reactions.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "rdkit",
+      "MyLogger",
+      "os",
+      "Manager",
+      "makeit.utilities.io.logger",
+      "RDLogger",
+      "MongoClient",
+      "makeit.utilities.io.pickle",
+      "multiprocessing",
+      "tqdm",
+      "defaultdict",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/historian/chemicals.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "gzip",
+      "rdkit",
+      "MyLogger",
+      "os",
+      "makeit.utilities.io.logger",
+      "RDLogger",
+      "hashlib",
+      "MongoClient",
+      "json",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/historian/chemicals_test.py",
+    "dependencies": [
+      "makeit.utilities.historian.chemicals",
+      "ChemHistorian",
+      "unittest"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/banned/__init__.py",
+    "dependencies": [
+      "Chem",
+      "makeit",
+      "rdkit",
+      "itertools",
+      "json",
+      "global_config"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/banned/banned_list.json",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/banned/prepare_list.py",
+    "dependencies": [
+      "rdkit.Chem",
+      "makeit.utilities.io.name_parser",
+      "os",
+      "name_to_molecule"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/banned/banned_names.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/buyable/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/buyable/pricer_test.py",
+    "dependencies": [
+      "unittest",
+      "makeit.utilities.buyable.pricer"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/buyable/pricer.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "gzip",
+      "MyLogger",
+      "os",
+      "Manager",
+      "makeit.utilities.io.logger",
+      "MongoClient",
+      "json",
+      "makeit.utilities.io.pickle",
+      "multiprocessing",
+      "tqdm",
+      "defaultdict",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/files.py",
+    "dependencies": [
+      "makeit.global_config",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/draw.py",
+    "dependencies": [
+      "rdkit",
+      "rdkit.Chem.AllChem",
+      "rdMolDraw2D",
+      "rdDepictor",
+      "defaultdict",
+      "rdkit.Chem.Draw",
+      "absolute_import",
+      "re",
+      "MolDraw2DSVG",
+      "os",
+      "__future__",
+      "Canvas",
+      "cairosvg",
+      "PIL",
+      "rdkit.Chem.Draw.cairoCanvas",
+      "rdkit.Chem.Draw.rdMolDraw2D",
+      "numpy",
+      "Image",
+      "rdkit.Chem",
+      "Geometry",
+      "collections",
+      "io"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/name_parser.py",
+    "dependencies": [
+      "sys",
+      "urlopen",
+      "urllib2",
+      "rdkit.Chem",
+      "urllib.request"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/draw_test.py",
+    "dependencies": [
+      "Image",
+      "os",
+      "makeit.utilities.io.draw",
+      "PIL",
+      "unittest"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/pickle.py",
+    "dependencies": [
+      "sys",
+      "six.moves",
+      "cPickle",
+      "six"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/model_loader.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "makeit.synthetic.evaluation.template_based",
+      "makeit.synthetic.context.nearestneighbor",
+      "pymongo",
+      "TemplateFreeNeuralNetScorer",
+      "makeit.retrosynthetic.transformer",
+      "makeit.synthetic.context.neuralnetwork",
+      "NeuralNetContextRecommender",
+      "TemplateNeuralNetScorer",
+      "makeit.synthetic.enumeration.transformer",
+      "makeit.synthetic.evaluation.fast_filter",
+      "makeit.global_config",
+      "os",
+      "ForwardTransformer",
+      "MongoClient",
+      "Pricer",
+      "FastFilterScorer",
+      "RetroTransformer",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "NNContextRecommender",
+      "makeit.synthetic.evaluation.template_free"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/logger.py",
+    "dependencies": [
+      "makeit.global_config",
+      "os",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/utilities/io/arg_parser.py",
+    "dependencies": [
+      "makeit.global_config",
+      "argparse"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/transformer.py",
+    "dependencies": [
+      "rdkit",
+      "MyLogger",
+      "rdchiral.initialization",
+      "partial",
+      "makeit.utilities.io.pickle",
+      "makeit.utilities.banned",
+      "rdchiral.main",
+      "pymongo",
+      "rdchiralReaction",
+      "makeit.prioritization.precursors.relevanceheuristic",
+      "cluster_precursors",
+      "functools",
+      "bson.objectid",
+      "ServerSelectionTimeoutError",
+      "pymongo.errors",
+      "BANNED_SMILES",
+      "makeit.synthetic.evaluation.fast_filter",
+      "makeit.global_config",
+      "Chem",
+      "makeit.utilities.cluster",
+      "os",
+      "makeit.interfaces.template_transformer",
+      "RelevanceTemplatePrioritizer",
+      "MongoClient",
+      "makeit.prioritization.templates.relevance",
+      "FastFilterScorer",
+      "numpy",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "ObjectId",
+      "TemplateTransformer",
+      "rdchiralRun",
+      "RelevanceHeuristicPrecursorPrioritizer",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/transformer_test.py",
+    "dependencies": [
+      "makeit.global_config",
+      "makeit.retrosynthetic.transformer",
+      "time",
+      "makeit.retrosynthetic.tree_builder",
+      "unittest"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/results.py",
+    "dependencies": [
+      "makeit.global_config",
+      "group_results",
+      "makeit.utilities.cluster",
+      "AllChem",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/tree_builder.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "allow_join_result",
+      "queue",
+      "defaultdict",
+      "ChemHistorian",
+      "Queue",
+      "makeit.retrosynthetic.transformer",
+      "celery.result",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker",
+      "multiprocessing",
+      "celery.bin.amqp",
+      "model_loader",
+      "makeit.global_config",
+      "makeit.utilities.formats",
+      "chem_dict",
+      "makeit.utilities.io",
+      "hashlib",
+      "askcos_site.askcos_celery.treebuilder.tb_worker",
+      "makeit.utilities.historian.chemicals",
+      "app",
+      "with_dummy",
+      "askcos_site.celery",
+      "Pricer",
+      "RetroTransformer",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "makeit.utilities.with_dummy",
+      "json",
+      "Process",
+      "time",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/reaxys_test.py",
+    "dependencies": [
+      "makeit.prioritization.templates.relevance",
+      "makeit",
+      "RetroTransformer",
+      "makeit.retrosynthetic.transformer",
+      "global_config",
+      "RelevanceTemplatePrioritizer",
+      "time",
+      "unittest"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/nodes.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/test_smiles.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/misc.py",
+    "dependencies": [
+      "gzip",
+      "csr_matrix",
+      "numpy",
+      "Pool",
+      "os",
+      "scipy.sparse",
+      "functools",
+      "AllChem",
+      "cPickle",
+      "partial",
+      "multiprocessing",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/tree_builder_test.py",
+    "dependencies": [
+      "makeit.global_config",
+      "sys",
+      "os",
+      "cPickle",
+      "unittest",
+      "pickle",
+      "makeit.retrosynthetic.mcts.tree_builder",
+      "rdkit.Chem",
+      "makeit.retrosynthetic.mcts.rl_model"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/rl_model.py",
+    "dependencies": [
+      "makeit.global_config",
+      "sys",
+      "numpy",
+      "MyLogger",
+      "random",
+      "os",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "tensorflow",
+      "makeit.utilities.io.pickle",
+      "time",
+      "traceback",
+      "math",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/tree_builder.py",
+    "dependencies": [
+      "sys",
+      "gzip",
+      "MyLogger",
+      "random",
+      "allow_join_result",
+      "itertools",
+      "queue",
+      "defaultdict",
+      "ChemHistorian",
+      "value_network_training_states",
+      "pickle",
+      "Reset",
+      "pymongo",
+      "Queue",
+      "bson.objectid",
+      "makeit.retrosynthetic.transformer",
+      "celery.result",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker",
+      "multiprocessing",
+      "model_loader",
+      "makeit.global_config",
+      "makeit.utilities.formats",
+      "get_feature_vec",
+      "chem_dict",
+      "os",
+      "makeit.utilities.io",
+      "time",
+      "makeit.retrosynthetic.mcts.nodes",
+      "makeit.utilities.historian.chemicals",
+      "RelevanceTemplatePrioritizer",
+      "traceback",
+      "argparse",
+      "with_dummy",
+      "makeit.mcts.misc",
+      "MongoClient",
+      "makeit.prioritization.templates.relevance",
+      "Pricer",
+      "numpy",
+      "collections",
+      "RetroTransformer",
+      "cPickle",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "makeit.utilities.with_dummy",
+      "Chemical",
+      "Process",
+      "ObjectId",
+      "makeit.mcts.cost",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/cost.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/test_data/test_02_get_buyable_paths.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/retrosynthetic/mcts/test_data/test_01_scopolamine_test.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/scripts/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/scripts/templates/reaxys/retro/reaxys_generate_retro_templates_v5.py",
+    "dependencies": [
+      "datetime",
+      "sys",
+      "rdkit",
+      "itertools",
+      "makeit.retro.draw",
+      "defaultdict",
+      "pymongo",
+      "numpy.random",
+      "rdkit.Chem.Draw",
+      "USE_STEREOCHEMISTRY",
+      "multiprocessing",
+      "re",
+      "makeit.global_config",
+      "os",
+      "__future__",
+      "RDLogger",
+      "global_config",
+      "tqdm",
+      "argparse",
+      "MongoClient",
+      "shuffle",
+      "Pool",
+      "AllChem",
+      "json",
+      "print_function",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/scripts/templates/reaxys/retro/reaxys_generate_retro_templates_v9_chiral.py",
+    "dependencies": [
+      "datetime",
+      "sys",
+      "rdkit",
+      "joblib",
+      "itertools",
+      "makeit.retro.draw",
+      "defaultdict",
+      "pymongo",
+      "numpy.random",
+      "copy",
+      "rdkit.Chem.Draw",
+      "multiprocessing",
+      "re",
+      "ChiralType",
+      "makeit.global_config",
+      "os",
+      "__future__",
+      "RDLogger",
+      "tqdm",
+      "argparse",
+      "MongoClient",
+      "shuffle",
+      "Pool",
+      "AllChem",
+      "Parallel",
+      "deepcopy",
+      "json",
+      "print_function",
+      "collections",
+      "rdkit.Chem.rdchem",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/scripts/templates/reaxys/forward/reaxys_generate_forward_templates.py",
+    "dependencies": [
+      "datetime",
+      "sys",
+      "rdkit",
+      "itertools",
+      "makeit.retro.draw",
+      "defaultdict",
+      "pymongo",
+      "numpy.random",
+      "rdkit.Chem.Draw",
+      "USE_STEREOCHEMISTRY",
+      "re",
+      "makeit.global_config",
+      "os",
+      "__future__",
+      "RDLogger",
+      "global_config",
+      "argparse",
+      "MongoClient",
+      "shuffle",
+      "AllChem",
+      "json",
+      "print_function",
+      "collections",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/scripts/templates/hartenfeller/hartenfeller.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/application/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/application/run.py",
+    "dependencies": [
+      "sys",
+      "MyLogger",
+      "evaluate_trees",
+      "TreeEvaluator",
+      "makeit.synthetic.evaluation.tree_evaluator",
+      "MCTS",
+      "makeit.global_config",
+      "askcos_site.askcos_celery.treeevaluator.tree_evaluation_coordinator",
+      "makeit.utilities.io",
+      "os",
+      "__future__",
+      "time",
+      "arg_parser",
+      "get_buyable_paths",
+      "makeit.retrosynthetic.mcts.tree_builder",
+      "makeit.utilities.io.logger",
+      "askcos_site.askcos_celery.treebuilder.tb_coordinator",
+      "print_function",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/prioritizer.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/default.py",
+    "dependencies": [
+      "makeit.prioritization.prioritizer",
+      "makeit.utilities.io.logger",
+      "Prioritizer",
+      "MyLogger"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/mincost.py",
+    "dependencies": [
+      "sys",
+      "tensorflow.keras.models",
+      "MyLogger",
+      "random",
+      "makeit.utilities.io.pickle",
+      "backend",
+      "tensorflow.keras",
+      "makeit.prioritization.prioritizer",
+      "tensorflow.keras.layers",
+      "makeit.global_config",
+      "os",
+      "Sequential",
+      "Prioritizer",
+      "Dense",
+      "inf",
+      "math",
+      "Pricer",
+      "numpy",
+      "AllChem",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "time",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/relevanceheuristic.py",
+    "dependencies": [
+      "Pricer",
+      "numpy",
+      "MyLogger",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/precursors_test.py",
+    "dependencies": [
+      "unittest",
+      "makeit.prioritization.precursors.mincost",
+      "makeit.prioritization.precursors.scscore"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/heuristic.py",
+    "dependencies": [
+      "Pricer",
+      "numpy",
+      "MyLogger",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/precursors/scscore.py",
+    "dependencies": [
+      "makeit.global_config",
+      "Pricer",
+      "sys",
+      "numpy",
+      "MyLogger",
+      "os",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "makeit.utilities.buyable.pricer",
+      "makeit.utilities.io.pickle",
+      "inf",
+      "time",
+      "math",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/contexts/probability.py",
+    "dependencies": [
+      "numpy",
+      "MyLogger",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/contexts/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/contexts/rank.py",
+    "dependencies": [
+      "numpy",
+      "MyLogger",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/relevance_test.py",
+    "dependencies": [
+      "makeit.prioritization.templates.relevance",
+      "numpy",
+      "os",
+      "unittest",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/relevance.py",
+    "dependencies": [
+      "makeit.global_config",
+      "numpy",
+      "MyLogger",
+      "makeit.prioritization.prioritizer",
+      "AllChem",
+      "Prioritizer",
+      "makeit.utilities.io.logger",
+      "tensorflow",
+      "softmax",
+      "scipy.special",
+      "requests",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/popularity.py",
+    "dependencies": [
+      "makeit.prioritization.prioritizer",
+      "makeit.utilities.io.logger",
+      "Prioritizer",
+      "MyLogger"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/test_data/relevance_02.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "makeit/prioritization/templates/test_data/relevance_01.pkl",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/database.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/requirements.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/wsgi.py",
+    "dependencies": [
+      "sys",
+      "os",
+      "get_wsgi_application",
+      "cdll",
+      "cairo",
+      "django.core.wsgi",
+      "ctypes"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/manage.py",
+    "dependencies": [
+      "sys",
+      "execute_from_command_line",
+      "os",
+      "django.core.management"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/celery.py",
+    "dependencies": [
+      "Celery",
+      "__future__",
+      "os",
+      "settings",
+      "absolute_import",
+      "django.conf",
+      "celery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/__init__.py",
+    "dependencies": [
+      "app",
+      ".celery",
+      "absolute_import",
+      "__future__"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/urls.py",
+    "dependencies": [
+      "settings",
+      "django.contrib",
+      "django.conf.urls.static",
+      "askcos_site",
+      "TemplateView",
+      "admin",
+      "api",
+      "static",
+      "django.views.generic",
+      "include",
+      "django.conf",
+      "django.contrib.auth.urls",
+      "askcos_site.main.views",
+      "django.urls"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/processors.py",
+    "dependencies": [
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/settings.py",
+    "dependencies": [
+      "makeit.global_config",
+      "askcos_site.askcos_celery.celeryconfig",
+      "makeit",
+      "os"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/wsgi.py",
+    "dependencies": [
+      "django.core.wsgi",
+      "os",
+      "get_wsgi_application"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/forms.py",
+    "dependencies": [
+      "MolFromSmiles",
+      "django.forms",
+      "forms",
+      "modelform_factory",
+      "django",
+      ".models",
+      "ConditionPredictorSetup",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/db.py",
+    "dependencies": [
+      "pymongo",
+      "gzip",
+      "json",
+      "makeit.global_config"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/models.py",
+    "dependencies": [
+      "django.db",
+      "models",
+      "User",
+      "django.contrib.auth.models"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/utils.py",
+    "dependencies": [
+      "sys",
+      "urllib.error",
+      "django.http",
+      "os",
+      "urlopen",
+      "urllib2",
+      "JsonResponse",
+      "app",
+      "HTTPError",
+      "askcos_site.celery",
+      "rdkit.Chem",
+      "urllib.request"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/globals.py",
+    "dependencies": [
+      "makeit.global_config",
+      "rdkit",
+      "os",
+      "settings",
+      "makeit.retrosynthetic.transformer",
+      "database",
+      "RDLogger",
+      "makeit.utilities.buyable.pricer",
+      "ReactionHistorian",
+      "makeit.utilities.historian.chemicals",
+      "makeit.utilities.io.pickle",
+      "db_client",
+      "makeit.prioritization.precursors.scscore",
+      "SCScorePrecursorPrioritizer",
+      "django.conf",
+      "makeit.utilities.historian.reactions",
+      "ChemHistorian"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/admin.py",
+    "dependencies": [
+      "django.contrib",
+      "admin"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/sites.py",
+    "dependencies": [
+      "get_sites",
+      "django.http",
+      "..utils",
+      "settings",
+      "__future__",
+      "render",
+      "ajax_error_wrapper",
+      "absolute_import",
+      "JsonResponse",
+      "django.template.loader",
+      "django.conf",
+      "...askcos_celery.siteselectivity.sites_worker",
+      "django.shortcuts",
+      "render_to_string"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/__init__.py",
+    "dependencies": [
+      ".index",
+      ".export",
+      ".status",
+      ".info",
+      ".context",
+      ".retro",
+      ".synth",
+      ".mapping",
+      ".evaluate",
+      ".users",
+      ".draw",
+      ".sites",
+      ".results",
+      ".scscore",
+      ".impurity",
+      ".buyables"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/context.py",
+    "dependencies": [
+      "datetime",
+      "render",
+      "django.shortcuts",
+      "django.http",
+      "..utils",
+      "get_n_conditions",
+      "...askcos_celery.contextrecommender.cr_network_worker",
+      "reverse",
+      "login_required",
+      "render_to_string",
+      "makeit.global_config",
+      "settings",
+      "os",
+      "ajax_error_wrapper",
+      "django.template.loader",
+      "django.conf",
+      "django.contrib.auth.views",
+      "numpy",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "time",
+      "django.urls",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/draw.py",
+    "dependencies": [
+      "render",
+      "makeit.utilities.io.draw",
+      "matplotlib.backends.backend_agg",
+      "literal_eval",
+      "MolsSmilesToImage",
+      "DrawingInputForm",
+      "django.shortcuts",
+      "MolsSmilesToImageHighlight",
+      "django.http",
+      "..utils",
+      "MappedReactionToHightlightImage",
+      "reverse",
+      "login_required",
+      "re",
+      "..forms",
+      "MolDraw2DSVG",
+      "settings",
+      "ajax_error_wrapper",
+      "cairosvg",
+      "ReactionStringToImage",
+      "PIL",
+      "FigureCanvasAgg",
+      "TransformStringToImage",
+      "django.conf",
+      "rdkit.Chem.Draw.rdMolDraw2D",
+      "django.contrib.auth.views",
+      "numpy",
+      "Image",
+      "rdkit.Chem",
+      "ast",
+      "django.contrib.auth.decorators",
+      "JsonResponse",
+      "rdChemReactions",
+      "django.urls",
+      "io"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/mapping.py",
+    "dependencies": [
+      "render",
+      "matplotlib.backends.backend_agg",
+      "DrawingInputForm",
+      "django.shortcuts",
+      "django.http",
+      "..utils",
+      "reverse",
+      "login_required",
+      "re",
+      "..forms",
+      "get_atom_mapping",
+      "settings",
+      "askcos_site.askcos_celery.atom_mapper.atom_mapping_worker",
+      "ajax_error_wrapper",
+      "FigureCanvasAgg",
+      "django.conf",
+      "django.contrib.auth.views",
+      "django.contrib.auth.decorators",
+      "JsonResponse",
+      "time",
+      "django.urls"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/status.py",
+    "dependencies": [
+      "render",
+      "django.shortcuts"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/export.py",
+    "dependencies": [
+      "render",
+      "can_control_robot",
+      "get_context_recommendations",
+      "django.shortcuts",
+      "django.http",
+      "..utils",
+      "...askcos_celery.contextrecommender.cr_coordinator",
+      "reverse",
+      "login_required",
+      ".users",
+      "render_to_string",
+      "settings",
+      "os",
+      "django.template.loader",
+      "django.conf",
+      "django.contrib.auth.views",
+      "django.contrib.auth.decorators",
+      "json",
+      "get_name_from_smiles",
+      "JsonResponse",
+      "django.urls",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/retro.py",
+    "dependencies": [
+      "datetime",
+      "render",
+      "makeit.utilities.banned",
+      "can_control_robot",
+      "defaultdict",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker_preload",
+      "pymongo.message",
+      "django.shortcuts",
+      "django.http",
+      "..utils",
+      "SmilesInputForm",
+      "..models",
+      "bson.objectid",
+      "celery.result",
+      ".users",
+      "reverse",
+      "login_required",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker",
+      "..forms",
+      "BANNED_SMILES",
+      "AsyncResult",
+      "render_to_string",
+      "os",
+      "BlacklistedReactions",
+      "ajax_error_wrapper",
+      "time",
+      "get_top_precursors",
+      "askcos_site.askcos_celery.treebuilder.tb_worker",
+      "app",
+      "get_buyable_paths",
+      "..globals",
+      "askcos_site.celery",
+      "django.contrib.auth.views",
+      "numpy",
+      "askcos_site.askcos_celery.treebuilder.tb_coordinator_mcts",
+      "RetroTransformer",
+      "django.urls",
+      "askcos_site.askcos_celery.treebuilder.tb_coordinator",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "bson",
+      "ObjectId",
+      "collections",
+      "django.template.loader"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/impurity.py",
+    "dependencies": [
+      "render",
+      "pymongo.message",
+      "django.shortcuts",
+      "clean_context",
+      "django.http",
+      "..utils",
+      "bson.objectid",
+      "celery.result",
+      "makeit.utilities.contexts",
+      "...askcos_celery.contextrecommender.cr_coordinator",
+      "reverse",
+      "login_required",
+      "ABCMeta",
+      "askcos_site.askcos_celery.impurity.impurity_worker",
+      "AsyncResult",
+      "render_to_string",
+      "get_impurities",
+      "settings",
+      "os",
+      "ajax_error_wrapper",
+      "time",
+      "django.template.loader",
+      "django.conf",
+      "..globals",
+      "abc",
+      "django.contrib.auth.views",
+      "numpy",
+      "django.urls",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "bson",
+      "ObjectId",
+      "PREDICTOR_FOOTNOTE",
+      "get_context_recommendations"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/price.py",
+    "dependencies": [
+      "render",
+      "django.shortcuts",
+      "askcos_site.main.views.users",
+      "django.http",
+      "..utils",
+      "reverse",
+      "login_required",
+      "render_to_string",
+      "settings",
+      "ajax_error_wrapper",
+      "django.template.loader",
+      "django.conf",
+      "..globals",
+      "Pricer",
+      "can_modify_buyables",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "django.urls"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/info.py",
+    "dependencies": [
+      "render",
+      "pymongo.message",
+      "django.shortcuts",
+      "pymongo",
+      "django.http",
+      "bson.objectid",
+      "ServerSelectionTimeoutError",
+      "pymongo.errors",
+      "login_required",
+      "can_view_reaxys",
+      ".users",
+      "makeit.global_config",
+      "settings",
+      "django.conf",
+      "MongoClient",
+      "django.contrib.auth.views",
+      "django.contrib.auth.decorators",
+      "JsonResponse",
+      "bson",
+      "ObjectId"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/scscore.py",
+    "dependencies": [
+      "scscorer",
+      "django.http",
+      "..globals",
+      "..utils",
+      "render",
+      "ajax_error_wrapper",
+      "JsonResponse",
+      "django.shortcuts"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/results.py",
+    "dependencies": [
+      "pymongo",
+      "django.shortcuts",
+      "makeit",
+      "askcos_site.main.models",
+      "render",
+      "celery.result",
+      "django.contrib.auth.decorators",
+      "global_config",
+      "app",
+      "login_required",
+      "askcos_site.celery",
+      "SavedResults",
+      "AsyncResult",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/synth.py",
+    "dependencies": [
+      "render",
+      "pymongo.message",
+      "django.shortcuts",
+      "clean_context",
+      "django.http",
+      "..utils",
+      "get_n_conditions",
+      "bson.objectid",
+      "makeit.utilities.contexts",
+      "...askcos_celery.contextrecommender.cr_network_worker",
+      "reverse",
+      "login_required",
+      "render_to_string",
+      "settings",
+      "os",
+      "ajax_error_wrapper",
+      "time",
+      "django.conf",
+      "evaluate",
+      "..globals",
+      "django.contrib.auth.views",
+      "numpy",
+      "askcos_site.askcos_celery.treeevaluator.scoring_coordinator",
+      "django.urls",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "bson",
+      "ObjectId",
+      "PREDICTOR_FOOTNOTE",
+      "django.template.loader"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/users.py",
+    "dependencies": [
+      "datetime",
+      "render",
+      "pymongo.message",
+      "django.shortcuts",
+      "pymongo",
+      "makeit",
+      "django.http",
+      "..models",
+      "bson.objectid",
+      "reverse",
+      "login_required",
+      "render_to_string",
+      "settings",
+      "os",
+      "global_config",
+      "django.template.loader",
+      "django.conf",
+      "MongoClient",
+      "django.contrib.auth.views",
+      "django.contrib.auth.decorators",
+      "JsonResponse",
+      "bson",
+      "ObjectId",
+      "SavedResults",
+      "django.urls"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/buyables.py",
+    "dependencies": [
+      "render",
+      "askcos_site.main.views.users",
+      "django.shortcuts",
+      "can_modify_buyables"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/score.py",
+    "dependencies": [
+      "scscorer",
+      "django.http",
+      "..globals",
+      "settings",
+      "..utils",
+      "render",
+      "ajax_error_wrapper",
+      "django.urls",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "reverse",
+      "login_required",
+      "django.template.loader",
+      "django.conf",
+      "django.shortcuts",
+      "render_to_string"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/index.py",
+    "dependencies": [
+      "render",
+      "django.shortcuts",
+      "login_required",
+      "django.contrib.auth.decorators"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/views/evaluate.py",
+    "dependencies": [
+      "datetime",
+      "render",
+      "fast_filter_check",
+      "django.shortcuts",
+      "clean_context",
+      "django.http",
+      "..utils",
+      "get_n_conditions",
+      "makeit.utilities.contexts",
+      "...askcos_celery.contextrecommender.cr_network_worker",
+      "reverse",
+      "login_required",
+      "render_to_string",
+      "makeit.global_config",
+      "settings",
+      "os",
+      "ajax_error_wrapper",
+      "...askcos_celery.treeevaluator.scoring_coordinator",
+      "django.conf",
+      "evaluate",
+      "django.contrib.auth.views",
+      "numpy",
+      "django.urls",
+      "django.contrib.auth.decorators",
+      "...askcos_celery.treebuilder.tb_c_worker",
+      "json",
+      "JsonResponse",
+      "time",
+      "django.template.loader",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/synth_interactive.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/robots.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/retro.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/results.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/drawing_modal.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/context.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/trees_none.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/faq.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/impurity_outcomes_only.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/mapping.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/trees_graph.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/modules.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/blacklisted_chemicals.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/retro_interactive_mcts.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/logout.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/nnSetupInput.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/impurity_interactive.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/redirect.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/examples.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/synth_outcomes_only.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/trees_only.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/saved_results.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/tutorial.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/login.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/pricing.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/sites.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/template.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/evaluate.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/rxid.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/sepInput.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/blacklisted_reactions.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/reaction_network.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/image.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/tree_child.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/context_recs_only.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/buyables.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/scscoring.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/status.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/retro_interactive.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/sites_recs_only.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/saved_results_id.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/main/templates/tree.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/tfserving.py",
+    "dependencies": [
+      "requests",
+      "numpy"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/celeryconfig.py",
+    "dependencies": [
+      "kombu",
+      "absolute_import",
+      "__future__",
+      "Exchange"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/siteselectivity/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/siteselectivity/sites_worker.py",
+    "dependencies": [
+      "rdkit",
+      "settings",
+      "__future__",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "Site_Predictor",
+      "django.conf",
+      "celery.signals",
+      "celery",
+      "makeit.synthetic.selectivity.site_selectivity"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/impurity/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/impurity/impurity_worker.py",
+    "dependencies": [
+      "ImpurityPredictor",
+      "rdkit",
+      "celery.signals",
+      "celeryd_init",
+      "shared_task",
+      "..atom_mapper.atom_mapping_worker",
+      "RDLogger",
+      "makeit.synthetic.impurity.impurity_predictor",
+      "..impurity.impurity_predictor_worker",
+      "fast_filter_check",
+      "celery",
+      "..treebuilder.tb_c_worker",
+      "predict_reaction",
+      "get_atom_mapping"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/impurity/impurity_predictor_worker.py",
+    "dependencies": [
+      "TemplateFreeNeuralNetScorer",
+      "rdkit",
+      "__future__",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "time",
+      "celery.signals",
+      "celery",
+      "makeit.synthetic.evaluation.template_free"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treeevaluator/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treeevaluator/template_free_forward_predictor_worker.py",
+    "dependencies": [
+      "makeit.synthetic.evaluation.rexgen_release.predict",
+      "TFFP",
+      "rdkit",
+      "__future__",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "celery.signals",
+      "celery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treeevaluator/forward_trans_worker.py",
+    "dependencies": [
+      "rdkit",
+      "settings",
+      "ForwardTransformer",
+      "celeryd_init",
+      "__future__",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "database",
+      "db_client",
+      "django.conf",
+      "time",
+      "celery.signals",
+      "makeit.synthetic.enumeration.transformer",
+      "celery",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treeevaluator/scoring_coordinator.py",
+    "dependencies": [
+      "rdkit",
+      "allow_join_result",
+      "Evaluator",
+      "pymongo",
+      "celery.result",
+      "shared_task",
+      "absolute_import",
+      "Terminated",
+      "celery",
+      "settings",
+      "__future__",
+      "RDLogger",
+      "django.conf",
+      "celery.signals",
+      "celery.exceptions",
+      "MongoClient",
+      "celeryd_init",
+      "makeit.synthetic.evaluation.evaluator",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treeevaluator/tree_evaluation_coordinator.py",
+    "dependencies": [
+      "rdkit",
+      "allow_join_result",
+      "TreeEvaluator",
+      "pymongo",
+      "celery.result",
+      "shared_task",
+      "absolute_import",
+      "Terminated",
+      "makeit.synthetic.evaluation.tree_evaluator",
+      "celery",
+      "settings",
+      "__future__",
+      "RDLogger",
+      "django.conf",
+      "celery.signals",
+      "celery.exceptions",
+      "MongoClient",
+      "celeryd_init",
+      "time"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/scripts/rabbitmqctl_stop.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/scripts/setup_rabbitmqctl.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/scripts/rabbitmqctl_start.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/contextrecommender/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/contextrecommender/cr_coordinator.py",
+    "dependencies": [
+      "askcos_site.askcos_celery.contextrecommender.cr_nn_worker",
+      "makeit.global_config",
+      "__future__",
+      "celeryd_init",
+      "allow_join_result",
+      "get_n_conditions",
+      "celery.result",
+      "shared_task",
+      "absolute_import",
+      "makeit.synthetic.context.nearestneighbor",
+      "askcos_site.askcos_celery.contextrecommender.cr_network_worker",
+      "time",
+      "celery.signals",
+      "celery",
+      "NNContextRecommender"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/contextrecommender/cr_network_worker.py",
+    "dependencies": [
+      "makeit.global_config",
+      "rdkit",
+      "settings",
+      "__future__",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "NeuralNetContextRecommender",
+      "makeit.synthetic.context.neuralnetwork",
+      "django.conf",
+      "celery.signals",
+      "celery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/contextrecommender/cr_nn_worker.py",
+    "dependencies": [
+      "makeit.global_config",
+      "rdkit",
+      "settings",
+      "__future__",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "makeit.synthetic.context.nearestneighbor",
+      "django.conf",
+      "celery.signals",
+      "celery",
+      "NNContextRecommender"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/atom_mapper/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/atom_mapper/atom_mapping_worker.py",
+    "dependencies": [
+      "rdkit",
+      "__future__",
+      "WLN_AtomMapper",
+      "celeryd_init",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "makeit.synthetic.atom_mapper.wln_mapper",
+      "time",
+      "celery.signals",
+      "celery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/tb_coordinator_mcts.py",
+    "dependencies": [
+      "rdkit",
+      "allow_join_result",
+      "django.db",
+      "defaultdict",
+      "ChemHistorian",
+      "pymongo",
+      "models",
+      "celery.result",
+      "shared_task",
+      "absolute_import",
+      "Terminated",
+      "celery",
+      "MCTS",
+      "makeit.global_config",
+      "settings",
+      "__future__",
+      "RDLogger",
+      "makeit.utilities.historian.chemicals",
+      "django.conf",
+      "celery.signals",
+      "celery.exceptions",
+      "MongoClient",
+      "makeit.retrosynthetic.mcts.tree_builder",
+      "Pricer",
+      "askcos_site.main.models",
+      "celeryd_init",
+      "makeit.utilities.buyable.pricer",
+      "time",
+      "collections",
+      "SavedResults"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/tb_coordinator.py",
+    "dependencies": [
+      "rdkit",
+      "allow_join_result",
+      "Evaluator",
+      "defaultdict",
+      "makeit.retrosynthetic.tree_builder",
+      "TreeBuilder",
+      "pymongo",
+      "celery.result",
+      "shared_task",
+      "absolute_import",
+      "Terminated",
+      "celery",
+      "makeit.global_config",
+      "settings",
+      "__future__",
+      "RDLogger",
+      "get_top_precursors",
+      "askcos_site.askcos_celery.treebuilder.tb_worker",
+      "django.conf",
+      "celery.signals",
+      "celery.exceptions",
+      "MongoClient",
+      "Pricer",
+      "celeryd_init",
+      "makeit.utilities.buyable.pricer",
+      "makeit.synthetic.evaluation.evaluator",
+      "time",
+      "collections"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/tb_worker.py",
+    "dependencies": [
+      "rdkit",
+      "pymongo",
+      "makeit.retrosynthetic.transformer",
+      "shared_task",
+      "absolute_import",
+      "celery.bin.amqp",
+      "celery",
+      "makeit.synthetic.evaluation.fast_filter",
+      "makeit.global_config",
+      "settings",
+      "__future__",
+      "RDLogger",
+      "app",
+      "django.conf",
+      "celery.signals",
+      "MongoClient",
+      "askcos_site.celery",
+      "FastFilterScorer",
+      "celeryd_init",
+      "RetroTransformer"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/tb_c_worker_preload.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      ".tb_c_worker",
+      "rdkit",
+      "settings",
+      "__future__",
+      "celeryd_init",
+      "RetroTransformer",
+      "makeit.retrosynthetic.transformer",
+      "shared_task",
+      "absolute_import",
+      "RDLogger",
+      "django.conf",
+      "celery.signals",
+      "TemplateRelevanceAPIModel",
+      "celery",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/askcos_celery/treebuilder/tb_c_worker.py",
+    "dependencies": [
+      "rdkit",
+      "TFServingAPIModel",
+      "create_rxn_Morgan2FP_separately",
+      "pymongo",
+      "makeit.retrosynthetic.transformer",
+      "shared_task",
+      "absolute_import",
+      "celery.bin.amqp",
+      "celery",
+      "makeit.global_config",
+      "settings",
+      "__future__",
+      "makeit.utilities.fingerprinting",
+      "..tfserving",
+      "RDLogger",
+      "softmax",
+      "app",
+      "django.conf",
+      "celery.signals",
+      "MongoClient",
+      "askcos_site.celery",
+      "numpy",
+      "celeryd_init",
+      "AllChem",
+      "RetroTransformer",
+      "scipy.special",
+      "bson",
+      "ObjectId",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/__init__.py",
+    "dependencies": [
+      "selectivity",
+      "forward",
+      "scscore",
+      "buyables",
+      "results",
+      "price",
+      "status",
+      "template",
+      "fast_filter",
+      ".",
+      "context",
+      "tree_builder",
+      "retro",
+      "validate_chem_name",
+      "cluster"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/context.py",
+    "dependencies": [
+      "askcos_site.askcos_celery.contextrecommender.cr_nn_worker",
+      "Chem",
+      "django.http",
+      "rdkit",
+      "get_n_conditions",
+      "askcos_site.askcos_celery.contextrecommender.cr_network_worker",
+      "JsonResponse",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/validate_chem_name.py",
+    "dependencies": [
+      "django.http",
+      "Chem",
+      "JsonResponse",
+      "rdkit"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/api-usage.ipynb",
+    "dependencies": [
+      "pprint",
+      "requests"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/status.py",
+    "dependencies": [
+      "django.http",
+      "JsonResponse",
+      "app",
+      "askcos_site.celery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/retro.py",
+    "dependencies": [
+      "askcos_site.main.views.users",
+      "Chem",
+      "django.http",
+      "rdkit",
+      "makeit",
+      "get_top_precursors",
+      "can_avoid_banned_chemicals",
+      "JsonResponse",
+      "global_config",
+      "makeit.utilities.banned",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker_preload",
+      "BANNED_SMILES",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/selectivity.py",
+    "dependencies": [
+      "get_sites",
+      "Chem",
+      "rdkit",
+      "django.http",
+      "JsonResponse",
+      "askcos_site.askcos_celery.siteselectivity.sites_worker",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/impurity.py",
+    "dependencies": [
+      "clean_context",
+      "Chem",
+      "django.http",
+      "rdkit",
+      "makeit.utilities.contexts",
+      "get_outcomes",
+      "JsonResponse",
+      "askcos_site.askcos_celery.impurity.impurity_worker",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/price.py",
+    "dependencies": [
+      "django.http",
+      "JsonResponse",
+      "makeit.utilities.buyable.pricer"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/forward.py",
+    "dependencies": [
+      "clean_context",
+      "Chem",
+      "django.http",
+      "rdkit",
+      "askcos_site.askcos_celery.treeevaluator.scoring_coordinator",
+      "makeit.utilities.contexts",
+      "JsonResponse",
+      "evaluate",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/template.py",
+    "dependencies": [
+      "pymongo",
+      "makeit.global_config",
+      "django.http",
+      "bson.objectid",
+      "JsonResponse",
+      "ObjectId",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/fast_filter.py",
+    "dependencies": [
+      "Chem",
+      "django.http",
+      "rdkit",
+      "makeit",
+      "JsonResponse",
+      "global_config",
+      "askcos_site.askcos_celery.treebuilder.tb_c_worker",
+      "fast_filter_check"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/api-usage.md",
+    "dependencies": [
+      "pprint",
+      "requests"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/scscore.py",
+    "dependencies": [
+      "Chem",
+      "django.http",
+      "rdkit",
+      "makeit.prioritization.precursors.scscore",
+      "JsonResponse",
+      "SCScorePrecursorPrioritizer"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/results.py",
+    "dependencies": [
+      "pymongo",
+      "makeit",
+      "django.http",
+      "askcos_site.main.models",
+      "celery.result",
+      "django.contrib.auth.decorators",
+      "JsonResponse",
+      "app",
+      "login_required",
+      "global_config",
+      "askcos_site.celery",
+      "SavedResults",
+      "AsyncResult",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/atommapper.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/buyables.py",
+    "dependencies": [
+      "askcos_site.main.views.users",
+      "pymongo",
+      "Chem",
+      "django.http",
+      "makeit",
+      "rdkit",
+      "can_modify_buyables",
+      "django.contrib.auth.decorators",
+      "json",
+      "JsonResponse",
+      "login_required",
+      "global_config",
+      "ObjectId",
+      "bson",
+      "io",
+      "pandas",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/cluster.py",
+    "dependencies": [
+      "group_results",
+      "django.http",
+      "makeit.utilities.cluster",
+      "AllChem",
+      "JsonResponse",
+      "rdkit.Chem"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/api/tree_builder.py",
+    "dependencies": [
+      "askcos_site.main.views.users",
+      "Chem",
+      "django.http",
+      "rdkit",
+      "askcos_site.askcos_celery.treebuilder.tb_coordinator_mcts",
+      "json",
+      "can_avoid_banned_chemicals",
+      "JsonResponse",
+      "makeit.utilities.banned",
+      "get_buyable_paths",
+      "defaultdict",
+      "collections",
+      "BANNED_SMILES",
+      "celery.exceptions",
+      "TimeoutError"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/date.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/default.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/default.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/support.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/bootstrap.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/tree-graph.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/buyables.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/loader.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/bootstrap-tour.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/fontawesome.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/network.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/vis.min.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/css/default.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/webfonts/fa-solid-900.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/webfonts/fa-regular-400.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/webfonts/fa-brands-400.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/fonts/glyphicons-halflings-regular.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/changelists.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/forms.css",
+    "dependencies": [
+      "url"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/base.css",
+    "dependencies": [
+      "url"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/widgets.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/login.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/rtl.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/dashboard.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/css/fonts.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/fonts/README.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/fonts/LICENSE.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/SelectBox.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/actions.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/timeparse.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/collapse.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/prepopulate.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/actions.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/calendar.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/urlify.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/jquery.init.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/core.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/SelectFilter2.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/collapse.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/inlines.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/prepopulate.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/inlines.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/admin/DateTimeShortcuts.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/admin/RelatedObjectLookups.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/vendor/jquery/LICENSE-JQUERY.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/vendor/jquery/jquery.js",
+    "dependencies": [
+      "jquery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/vendor/jquery/jquery.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/vendor/xregexp/LICENSE-XREGEXP.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/js/vendor/xregexp/xregexp.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-no.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-alert.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-yes.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-calendar.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/tooltag-arrowright.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-unknown-alt.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/sorting-icons.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/tooltag-add.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/search.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-clock.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/LICENSE",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/inline-delete.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-changelink.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/selector-icons.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/calendar-icons.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-unknown.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/README.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-addlink.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/icon-deletelink.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/gis/move_vertex_on.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/admin/img/gis/move_vertex_off.svg",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/vue.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/network.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/status.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/tree-builder-results.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/results.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/bootstrap.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/browser-compat.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/date.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/vis.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/buyables.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/default.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/bootstrap-tour.min.js",
+    "dependencies": [
+      "jquery"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/tree-graph.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/js/jquery-3.3.1.min.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_SVG.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_depict_action_callback.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_callback_and_star.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_resize.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_minimal2.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_atom_highlight_demo.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_depict.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_minimal3.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_dnd_demo.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/bootstrap.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_depict_smiles.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_depict_action.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/.directory",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_parent_and_metabolites.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_hidden.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_test.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_template.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JME_to_JSME.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_smiles_atom_highlight.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/release_notes.txt",
+    "dependencies": [
+      "MOL"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_autoresize.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_depict_edit_toggle.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_chemical_resolver_demo.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/test_depict_many_smiles_in_table.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/doc.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/doc.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_minimal.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/license.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/bootstrap.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JSME_editor_plus_SVG.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/JME_to_JSME_simple.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/allclasses-frame.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/constant-values.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/index-all.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/help-doc.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/package-list",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/overview-tree.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/deprecated-list.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/script.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/allclasses-noframe.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/index.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/stylesheet.css",
+    "dependencies": [
+      "url"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/export/client/package-frame.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/export/client/JSME.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/export/client/package-tree.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/export/client/Utils.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/api_javadoc/export/client/package-summary.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jme_examples/jme_example2.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jme_examples/jme_example3.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jme_examples/jme_example1.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jme_examples/jme_window.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jme_examples/jme_example4.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/61B683D3493CAED438D5743A0404863D.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/C9EEF554958AACEE6A060F620375E4FA.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/8816D61E367E34DBCFA53666849E21D8.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/A2384E54F71557BAEA414A43D47F17EA.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/jsa.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/96E40B969193BD74B8A621486920E79C.cache.js",
+    "dependencies": [
+      "fs",
+      "path"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/293DFEFA807A962F28C09E358B34A434.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/8BDB7ED57B756F8D50277056A0D59DA8.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/222ADBFEC322C2723C6ED2C4FB31B217.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/D9A64F1634E29088B910B3E0D4621E49.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/6ABB8447ACAB1353A478923AC9C0550B.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/D4DF9EC9DD21B943E35F3D5696D5D2A1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/jsme.devmode.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/compilation-mappings.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/jsme.nocache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/C8A71BD2E1367E9BB43A1B9C25871BEE.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/7A65B607B90DE29D7EA26AA83BF69D4F.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D4DF9EC9DD21B943E35F3D5696D5D2A1/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/7A65B607B90DE29D7EA26AA83BF69D4F/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/A2384E54F71557BAEA414A43D47F17EA/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/222ADBFEC322C2723C6ED2C4FB31B217/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/61B683D3493CAED438D5743A0404863D/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C9EEF554958AACEE6A060F620375E4FA/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/D9A64F1634E29088B910B3E0D4621E49/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/293DFEFA807A962F28C09E358B34A434/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8BDB7ED57B756F8D50277056A0D59DA8/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/C8A71BD2E1367E9BB43A1B9C25871BEE/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/8816D61E367E34DBCFA53666849E21D8/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/6.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/1.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/9.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/8.cache.js",
+    "dependencies": [
+      "into"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/5.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/4.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/7.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/3.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/deferredjs/6ABB8447ACAB1353A478923AC9C0550B/2.cache.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/gwt/chrome/chrome.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/gwt/chrome/mosaic_rtl.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/gwt/chrome/mosaic.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/static/jsme/jsme/gwt/chrome/chrome_rtl.css",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/base.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/registration/password_change_form.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/registration/password_change_done.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/registration/logged_out.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/registration/login.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/password_reset_form.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/registration_complete.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/password_reset_confirm.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/activation_email.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/password_reset_email.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/registration_form.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/password_reset_done.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/activation_email_subject.txt",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/activate.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/registration_closed.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/password_reset_complete.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/templates/django_registration/activation_complete.html",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/deprecated/SPARC.py",
+    "dependencies": [
+      "LinearLocator",
+      "matplotlib.ticker",
+      "numpy",
+      "os",
+      "mpl_toolkits.mplot3d",
+      "matplotlib",
+      "matplotlib.pyplot",
+      "cm",
+      "json",
+      "requests",
+      "csv",
+      "Axes3D"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "askcos/askcos_site/deprecated/__init__.py",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/customization",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/.env",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/docker-compose.yml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/restore.sh",
+    "dependencies": [
+      "django.contrib.contenttypes.models",
+      "makeit",
+      "ContentType"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/uwsgi_params",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/deploy.sh",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/backup.sh",
+    "dependencies": [
+      "makeit"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/nginx.conf",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/nginx.http.conf",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/transfer_results_to_mongo.py",
+    "dependencies": [
+      "pymongo",
+      "sys",
+      "makeit",
+      "pathlib",
+      "json",
+      "global_config",
+      "Path",
+      "MongoClient"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/nginx.https.conf",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/mongo/createSmilesIndex.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/mongo/pickle_to_json.py",
+    "dependencies": [
+      "gzip",
+      "json",
+      "argparse",
+      "pickle"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/mongo/clearDB.js",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/mongo/clean_buyables.py",
+    "dependencies": [
+      "gzip",
+      "copy",
+      "Chem",
+      "rdkit",
+      "json"
+    ],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/redis/service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/redis/deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/rabbitmq/service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/rabbitmq/deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mongo/service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mongo/deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mongo/pv.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/cr_network_worker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/impurity_worker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/tb_coordinator_mcts-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/sites-worker.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/sc_coordinator-deployments.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/cr_coordinator-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/atom_mapping_worker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/ft_worker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/te_coordinator-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/celery/tb_c_worker-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/tf-serving/fast-filter-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/tf-serving/template-relevance-reaxys-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/tf-serving/fast-filter-service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/tf-serving/template-relevance-reaxys-deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mysql/service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mysql/deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/mysql/pv.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/django/configmap.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/django/service.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  },
+  {
+    "file": "deploy/k8/django/deployment.yaml",
+    "dependencies": [],
+    "llama_nemotron_8b_status": "failed",
+    "gemini_embedding_2_status": "failed"
+  }
+]
